@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colores institucionales -->
+    <color name="ipn_maroon">#6A1B3F</color>
+    <color name="escom_blue">#003B70</color>
+    <color name="ipn_gold">#C9A227</color>
+
+    <!-- Colores de apoyo -->
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+
+    <!-- Estado Bluetooth -->
+    <color name="connected">#2E7D32</color>
+    <color name="disconnected">#C62828</color>
+
+    <!-- Básicos -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>
